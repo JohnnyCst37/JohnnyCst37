@@ -1,31 +1,34 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=110&section=header"/>
+# Johnny Fernandes
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=0F172A&size=28&center=true&vCenter=true&width=900&lines=OL%C3%81%2C+SOU+JOHNNY+FERNANDES;ANALISTA+DE+DADOS+%26+POWER+BI;CONSULTOR+DE+NEG%C3%93CIOS;CRIADOR+DO+CONSULTANTFLOW+E+SAD+SCHOOL" alt="Johnny Fernandes" />
-</p>
+**Análise de Dados & Consultoria para PMEs** · Primavera do Leste, MT  
+[LinkedIn](https://www.linkedin.com/in/johnnyfernandes37) · [fernandesjohnnys@gmail.com](mailto:fernandesjohnnys@gmail.com)
 
 ---
-**Consultor de Negócios & Analista de Dados** em Primavera do Leste (MT). Ajudo pequenas e médias empresas (PMEs) e instituições de ensino a transformar dados espalhados em fluxo de caixa previsível, controle de estoque e processos eficientes.
 
-## O que eu construo e entrego
-- **Business Intelligence & Análise de Dados:** ETL, Power Query, DAX e dashboards gerenciais no **Microsoft Power BI**, além de análise exploratória e limpeza de dados com **Python (`pandas`, `numpy`, `matplotlib`, `seaborn`)** e **SQL**.
-- **Sistemas, Automação e IA Aplicada:** Prototipação e entrega de soluções usando o ecossistema **Google Developer Program**, **Firebase**, **Google AI Studio (Gemini)**, **n8n** e desenvolvimento web (HTML, CSS, JavaScript, TypeScript/Next.js).
-- **Consultoria de Negócios (JS Fernandes LTDA):** Diagnósticos operacionais em 4 pilares — financeiro, almoxarifado/estoque, gestão de clientes e processos internos.
+Atuo ajudando pequenas e médias empresas (especialmente negócios baseados em agenda e recorrência) a organizar bases cadastrais, reduzir perda de clientes inativos e estruturar decisões apoiadas em dados — com foco em clareza operacional e governança (LGPD).
 
-## Produtos Proprietários (Repositórios Privados)
-- **ConsultantFlow:** Plataforma de diagnóstico empresarial, geração de propostas comerciais e indicadores para PMEs.
-- **SAD School:** Sistema de governança pedagógica, calendário inteligente e automação de rotinas escolares.
+Em paralelo à atuação consultiva, estou em consolidação prática contínua para **Análise de Dados e Business Intelligence**, reforçando fundamentos de **tratamento de dados em Python**, **SQL** e **Power BI** a partir de problemas reais de negócio (`#FeitoNaMão`).
 
-## Projetos Públicos em Destaque
-- **[Data_Analyst](https://github.com/JohnnyCst37/Data_Analyst):** Projetos de ETL, DAX e dashboards em Power BI (Especialista em Power BI — EBAC).
-- **[credit-score-processamento-data-science](https://github.com/JohnnyCst37/credit-score-processamento-data-science):** Análise Exploratória de Dados (EDA), tratamento de dados e correlação de Pearson.
-- **[Telecom-Data-Preprocessing_2](https://github.com/JohnnyCst37/Telecom-Data-Preprocessing_2):** Pré-processamento, investigação univariada e preparação para modelagem.
-- **[price-stats-data-science](https://github.com/JohnnyCst37/price-stats-data-science):** Análise estatística de preços por categoria com média, mediana, desvio padrão e boxplots.
-- **[ecommerce_graficos](https://github.com/JohnnyCst37/ecommerce_graficos):** Visualizações exploratórias em Python com Seaborn e Matplotlib.
+## O que eu entrego hoje
+
+- **Higienização e Diagnóstico de Bases (PMEs):** saneamento de cadastros legados, padronização de contatos, segmentação de clientes ativos vs. inativos e desenho de rotinas práticas de acompanhamento.
+- **Tratamento e Análise Exploratória de Dados:** limpeza, organização e leitura estatística descritiva de bases tabulares com **Python (`pandas`, `matplotlib`, `seaborn`)** e **Excel / Google Sheets**.
+- **Business Intelligence (base em consolidação):** fundamentos de ETL, Power Query e dashboards gerenciais no **Microsoft Power BI** (formação EBAC) e prática diária de **SQL**.
+- **Uso Crítico de IA Aplicada:** uso de IA como apoio à prototipação e produtividade, priorizando entendimento do problema, segurança, LGPD e validação prática antes de levar qualquer solução para produção.
+
+## Repositórios em destaque (Estudos — Formação EBAC)
+
+> Portfólio em reestruturação ativa: os repositórios abaixo são estudos práticos de estatística descritiva e visualização de dados. Novos estudos aplicados em Python e SQL (com bases sintéticas/anonimizadas inspiradas em gargalos reais de PMEs) estão sendo publicados progressivamente.
+
+- **[price-stats-data-science](https://github.com/JohnnyCst37/price-stats-data-science)** — Análise estatística descritiva de preços por categoria (média, mediana, desvio padrão, boxplots e comparação de descontos em Python).
+- **[ecommerce_graficos](https://github.com/JohnnyCst37/ecommerce_graficos)** — Visualizações exploratórias em Python com `matplotlib` e `seaborn`.
+
+## Foco técnico atual
+
+- **Consolidando na prática:** tratamento de dados em Python (`pandas`), consultas **SQL** (`SELECT`, `JOIN`, agregações e modelagem relacional) e modelagem/DAX no **Power BI**.
+- **Publicações:** artigos semanais no [LinkedIn](https://www.linkedin.com/in/johnnyfernandes37) sobre bastidores analíticos em pequenos negócios, qualidade de dados e limites reais de IA aplicada.
 
 ## Contato
+
 - **LinkedIn:** [linkedin.com/in/johnnyfernandes37](https://www.linkedin.com/in/johnnyfernandes37)
-- **E-mail:** fernandesjohnnnys@gmail.com
-
----
-
+- **E-mail:** [fernandesjohnnys@gmail.com](mailto:fernandesjohnnys@gmail.com)
